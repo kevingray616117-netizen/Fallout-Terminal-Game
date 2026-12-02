@@ -13,7 +13,7 @@ WORD_POOLS = {
         "GHOULS", "BUNKER", "REACTR"
     ],
     "hard": [
-        "TERMINAL", "WASTELAND",
+        "TERMINAL", "WSTELAND",
         "POWERARM", "SCAVENGE",
         "RADIATOR"
     ]
